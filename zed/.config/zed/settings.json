@@ -56,7 +56,17 @@
     "light": "One Light",
     "dark": "Catppuccin Mocha",
   },
+  "languages": {
+    "Nix": {
+      "language_servers": ["nil", "!nixd"]
+    }
+  },
   "lsp": {
+    "nil": {
+      "binary": {
+        "path": "~/.nix-profile/bin/nil",
+      },
+    },
     "lua-language-server": {
       "binary": {
         "path": "~/.local/share/nvim/mason/bin/lua-language-server",
