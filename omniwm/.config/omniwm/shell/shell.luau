@@ -1,0 +1,81 @@
+return {
+    profile = "celestial",
+    profiles = {
+        celestial = {
+            center = {
+                "active-window",
+            },
+            island = {
+                fullscreen = "hide",
+            },
+            leading = {
+                "apple-menu",
+                "app-menu",
+                "clock",
+                "workspaces",
+                "scratchpads",
+            },
+            scheme = "tonalSpot",
+            theme = "wallpaper",
+            trailing = {
+                "media",
+                "notifications",
+                "volume",
+                "status",
+                "control-center",
+                "system-stats",
+                "power",
+            },
+            widgets = {
+                clock = {
+                    date = true,
+                    icon = false,
+                },
+                workspaces = {
+                    compact = false,
+                    indicator = "pills",
+                    occupiedBackground = false,
+                },
+            },
+            workspaceBar = {
+                fullWidth = true,
+                fullWidthNotchMode = "rightOfNotch",
+                height = 40.0,
+                hideEmptyWorkspaces = false,
+                notificationBadges = "dot",
+                position = "left",
+                reserveLayoutSpace = true,
+                showFloatingWindows = true,
+                solidBlackBackground = false,
+                transparentBackground = false,
+                windowLevel = "status",
+            },
+            priority = {
+                "workspaces",
+                "app-menu",
+                "apple-menu",
+                "clock",
+                "control-center",
+                "volume",
+                "notifications",
+                "scratchpads",
+                "system-stats",
+                "media",
+                "active-window",
+                "power",
+                "status",
+                "omniwm",
+                "hidden-bar",
+                "battery-details",
+                "wifi",
+            },
+        },
+        default = {
+            workspaceBar = {
+                position = "left",
+                hoverPreviewsEnabled = true,
+                deduplicateAppIcons = false,
+            },
+        },
+    },
+}
