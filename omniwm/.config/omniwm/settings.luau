@@ -1242,7 +1242,7 @@ local settings: OmniWMSettings = {
         },
     },
     island = {
-        enabled = true,
+        enabled = false,
     },
     keyboardModes = {},
     launcher = {
