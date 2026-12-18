@@ -159,6 +159,9 @@ local settings: OmniWMSettings = {
         },
         enabled = false,
         width = 2.5,
+        inactiveWindowDimming = {
+            enabled = false,
+        },
     },
     clipboard = {
         historyEnabled = false,
@@ -1251,7 +1254,7 @@ local settings: OmniWMSettings = {
         entries = {},
         shell = "system",
         shellExecutable = "",
-        terminal = "terminal",
+        terminal = "kitty",
     },
     monitorBarOverrides = {},
     monitorDwindleOverrides = {},
