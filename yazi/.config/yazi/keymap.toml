@@ -2,3 +2,8 @@
 on   = [ "e" ]
 run  = "plugin archive --args=extract"
 desc = "Extract archive"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "o" ]
+run  = 'cd "~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Obsidian Vault"'
+desc = "Go to Obsidian iCloud"
