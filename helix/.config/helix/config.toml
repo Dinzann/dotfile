@@ -1,4 +1,4 @@
-theme = "catppuccin_mocha"
+theme = "my_catppuccin"
 
 [editor]
 color-modes = true
@@ -6,6 +6,17 @@ line-number = "relative"
 mouse = true
 cursorline = true
 auto-completion = true
+auto-info = true
+completion-trigger-len = 1
+completion-timeout = 200
+completion-replace = true
+popup-border = "all" # 可选: "none", "all", "popup", "menu"
+
+[editor.lsp]
+display-messages = true
+display-inlay-hints = true
+display-signature-help-docs = true
+auto-signature-help = true
 
 [editor.cursor-shape]
 insert = "bar"

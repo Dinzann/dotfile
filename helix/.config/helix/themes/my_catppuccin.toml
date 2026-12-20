@@ -1,0 +1,6 @@
+inherits = "catppuccin_mocha"
+
+"ui.popup" = { fg = "text", bg = "mantle" }
+"ui.menu" = { fg = "subtext1", bg = "surface0" }
+"ui.menu.selected" = { fg = "base", bg = "mauve", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "mauve", bg = "surface1" }
